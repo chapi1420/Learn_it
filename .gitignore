@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and models (keep large files out of git)
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+data/raw/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Node / web
+node_modules/
+.next/
+dist/
+build/
+
+# Kotlin / Java / Android
+*.class
+*.jar
+.gradle/
+out/
+local.properties
+
+# Flutter / mobile
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
