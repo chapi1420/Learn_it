@@ -1,6 +1,6 @@
 # 100 Days of learn_it
 
-A path from ML basics to deployed AI apps (web + mobile), one small step a day.
+My build-in-public schedule for filling in the [roadmap](README.md#the-roadmap), one small step a day.
 Each day produces something real: a note, a notebook, an exercise, or a project step.
 
 ## How each day works (15–60 minutes)
@@ -33,30 +33,30 @@ Keep the repo **public** so the work counts on your profile.
 ## Phase 0: Setup (Days 1–5)
 
 - [x] **Day 1**: Connect the local folder to GitHub, add `.gitignore`, `LOG.md` and this plan. First PR: README skeleton. Merge it yourself.
-- [ ] **Day 2**: Roadmap README with a Mermaid diagram of the full path (ML → DL → LLMs/RAG → Agents → Web → Mobile).
+- [x] **Day 2**: Beginner roadmap diagram in the README, numbered stage folders with a README each, and a cleanup of the older notes.
 - [ ] **Day 3**: Issue template and PR template in `.github/`. Open and close a small issue (like a typo) within 5 minutes.
-- [ ] **Day 4**: A topic README template, and a README in every folder (`AI/ml`, `AI/RAG`, `AI/agent`, `web`, `mobile`).
+- [ ] **Day 4**: Foundations notes: the terminal and Git commands I use every day → `01-foundations/git-and-terminal.md`
 - [ ] **Day 5**: Turn on GitHub Discussions and post "Ask me anything about learning AI". Add a GitHub Action that checks links in markdown files.
 
 ## Phase 1: ML foundations (Days 6–30)
 
-- [ ] **Day 6**: NumPy arrays: creating them, shape, dtype → `AI/ml/numpy/01-arrays.ipynb`
+- [ ] **Day 6**: NumPy arrays: creating them, shape, dtype → `05-machine-learning/numpy/01-arrays.ipynb`
 - [ ] **Day 7**: Review: Week 1 retro
-- [ ] **Day 8**: Indexing, slicing, boolean masks → `AI/ml/numpy/02-indexing.ipynb`
-- [ ] **Day 9**: Broadcasting, with diagrams → `AI/ml/numpy/03-broadcasting.ipynb`
-- [ ] **Day 10**: Vectorization: loops vs. vectorized code, with timings → fill in `AI/ml/numpy/vectorization.ipynb`
-- [ ] **Day 11**: Linear algebra in NumPy: dot, matmul, norms → `AI/ml/numpy/04-linalg.ipynb`
-- [ ] **Day 12**: Mini project: linear regression from scratch in NumPy → `AI/ml/projects/linreg-numpy/`
-- [ ] **Day 13**: pandas basics: Series, DataFrame, reading CSV → `AI/ml/pandas/01-basics.ipynb`
+- [ ] **Day 8**: Indexing, slicing, boolean masks → `05-machine-learning/numpy/02-indexing.ipynb`
+- [ ] **Day 9**: Broadcasting, with diagrams → `05-machine-learning/numpy/03-broadcasting.ipynb`
+- [ ] **Day 10**: Vectorization: loops vs. vectorized code, with timings → `05-machine-learning/numpy/04-vectorization.ipynb`
+- [ ] **Day 11**: Linear algebra in NumPy: dot, matmul, norms → `05-machine-learning/numpy/05-linalg.ipynb`
+- [ ] **Day 12**: Mini project: linear regression from scratch in NumPy → `05-machine-learning/projects/linreg-numpy/`
+- [ ] **Day 13**: pandas basics: Series, DataFrame, reading CSV → `05-machine-learning/pandas/01-basics.ipynb`
 - [ ] **Day 14**: Review: Week 2 retro
 - [ ] **Day 15**: pandas cleaning: missing values, types, duplicates
 - [ ] **Day 16**: pandas: groupby, merge, pivot
-- [ ] **Day 17**: Visualization essentials with matplotlib and seaborn → `AI/ml/viz/`
-- [ ] **Day 18**: Mini project: explore a public dataset (EDA) → `AI/ml/projects/eda/`
-- [ ] **Day 19**: Math note: derivatives and gradient descent, explained simply → `AI/ml/math/gradient-descent.md`
-- [ ] **Day 20**: Probability and statistics cheat sheet → `AI/ml/math/stats.md`
+- [ ] **Day 17**: Visualization essentials with matplotlib and seaborn → `05-machine-learning/viz/`
+- [ ] **Day 18**: Mini project: explore a public dataset (EDA) → `05-machine-learning/projects/eda/`
+- [ ] **Day 19**: Math note: derivatives and gradient descent, explained simply → `04-math/gradient-descent.md`
+- [ ] **Day 20**: Probability and statistics cheat sheet → `04-math/stats.md`
 - [ ] **Day 21**: Review: Week 3 retro
-- [ ] **Day 22**: scikit-learn workflow: train/test split, fit, predict → `AI/ml/sklearn/01-workflow.ipynb`
+- [ ] **Day 22**: scikit-learn workflow: train/test split, fit, predict → `05-machine-learning/sklearn/01-workflow.ipynb`
 - [ ] **Day 23**: Classification: logistic regression, plus accuracy, precision, recall and F1
 - [ ] **Day 24**: Decision trees and random forests
 - [ ] **Day 25**: Overfitting, cross-validation, regularization
@@ -64,11 +64,11 @@ Keep the repo **public** so the work counts on your profile.
 - [ ] **Day 27**: Unsupervised learning: k-means and PCA
 - [ ] **Day 28**: Review: Week 4 retro
 - [ ] **Day 29**: Project: end-to-end ML project (data → model → evaluation → README)
-- [ ] **Day 30**: Write-up: "What I'd tell my past self about ML basics" in `AI/ml/README.md`. **Share post #1.**
+- [ ] **Day 30**: Write-up: "What I'd tell my past self about ML basics" in `05-machine-learning/README.md`. **Share post #1.**
 
 ## Phase 2: Deep learning (Days 31–45)
 
-- [ ] **Day 31**: PyTorch tensors and autograd → `AI/dl/01-tensors.ipynb`
+- [ ] **Day 31**: PyTorch tensors and autograd → `06-deep-learning/01-tensors.ipynb`
 - [ ] **Day 32**: A tiny neural network from scratch in NumPy (forward and backward pass)
 - [ ] **Day 33**: PyTorch training loop: an MLP on MNIST
 - [ ] **Day 34**: Loss functions and optimizers explained
@@ -76,7 +76,7 @@ Keep the repo **public** so the work counts on your profile.
 - [ ] **Day 36**: CNNs: convolution and pooling; a small CIFAR-10 model
 - [ ] **Day 37**: Transfer learning with a pretrained model
 - [ ] **Day 38**: Sequences: how RNNs work, and why attention came next
-- [ ] **Day 39**: Attention and transformers, with a diagram → `AI/dl/transformers.md`
+- [ ] **Day 39**: Attention and transformers, with a diagram → `06-deep-learning/transformers.md`
 - [ ] **Day 40**: Tokenization: BPE, tokens, context windows
 - [ ] **Day 41**: Embeddings: what they are, with a cosine-similarity demo
 - [ ] **Day 42**: Review: Week 6 retro
@@ -86,16 +86,16 @@ Keep the repo **public** so the work counts on your profile.
 
 ## Phase 3: LLMs and RAG (Days 46–60)
 
-- [ ] **Day 46**: Calling an LLM API: messages, system prompts, temperature → `AI/llm/01-api.ipynb`
+- [ ] **Day 46**: Calling an LLM API: messages, system prompts, temperature → `07-llms-and-rag/01-llm-api.ipynb`
 - [ ] **Day 47**: Prompting patterns that actually work, with examples
 - [ ] **Day 48**: Structured output (JSON) and streaming
 - [ ] **Day 49**: Review: Week 7 retro
-- [ ] **Day 50**: RAG explained, with a diagram → `AI/RAG/README.md`
+- [ ] **Day 50**: RAG explained, with a diagram → `07-llms-and-rag/rag.md`
 - [ ] **Day 51**: Loading documents and chunking strategies
 - [ ] **Day 52**: Embeddings and a vector store (FAISS or Chroma)
 - [ ] **Day 53**: Retrieval: top-k and hybrid search (keyword + vector)
 - [ ] **Day 54**: Re-ranking results
-- [ ] **Day 55**: Build: a RAG app that answers questions about this repo's notes → `AI/RAG/projects/ask-learn-it/`
+- [ ] **Day 55**: Build: a RAG app that answers questions about this repo's notes → `07-llms-and-rag/projects/ask-learn-it/`
 - [ ] **Day 56**: Review: Week 8 retro
 - [ ] **Day 57**: Evaluating RAG: a test question set, retrieval hit rate, faithfulness
 - [ ] **Day 58**: Common RAG failures and how to fix them
@@ -104,7 +104,7 @@ Keep the repo **public** so the work counts on your profile.
 
 ## Phase 4: Agents (Days 61–75)
 
-- [ ] **Day 61**: What an agent is: the think → act → observe loop, with a diagram → `AI/agent/README.md`
+- [ ] **Day 61**: What an agent is: the think → act → observe loop, with a diagram → `08-agents/agent-loop.md`
 - [ ] **Day 62**: Tool calling from scratch
 - [ ] **Day 63**: Review: Week 9 retro
 - [ ] **Day 64**: An agent with two tools (calculator and web search)
@@ -122,7 +122,7 @@ Keep the repo **public** so the work counts on your profile.
 
 ## Phase 5: Web (Days 76–88)
 
-- [ ] **Day 76**: FastAPI basics → `web/fastapi/01-basics/`
+- [ ] **Day 76**: FastAPI basics → `03-web/fastapi/01-basics/`
 - [ ] **Day 77**: Review: Week 11 retro
 - [ ] **Day 78**: An API for your RAG/agent project
 - [ ] **Day 79**: Authentication basics (API keys, JWT)
@@ -138,7 +138,7 @@ Keep the repo **public** so the work counts on your profile.
 
 ## Phase 6: Mobile (Days 89–96)
 
-- [ ] **Day 89**: Flutter vs. React Native: pick one and explain why → `mobile/README.md`
+- [ ] **Day 89**: Native Kotlin vs. Flutter vs. React Native: pick one and explain why → `09-mobile/choosing-a-framework.md`
 - [ ] **Day 90**: Hello-world app with navigation
 - [ ] **Day 91**: Review: Week 13 retro
 - [ ] **Day 92**: A chat screen that calls your deployed API
