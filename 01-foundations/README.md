@@ -17,6 +17,11 @@ Every later stage assumes you can run code, install packages and track changes. 
 |---|---|
 | Async programming in Python | [python/asyncio](python/asyncio/) |
 
+## Projects I built at this stage
+- [python_learn](https://github.com/chapi1420/python_learn): 50+ solved Python exercises
+- [Frontier_tech_python](https://github.com/chapi1420/Frontier_tech_python): lists, dictionaries, strings and a library manager
+- [GDSC-Backend](https://github.com/chapi1420/GDSC-Backend): async JavaScript and Node.js
+
 ## Free resources
 - [The Missing Semester of Your CS Education](https://missing.csail.mit.edu/): terminal, Git, editors
 - [Pro Git](https://git-scm.com/book/en/v2): the free Git book

@@ -13,6 +13,10 @@ Neural networks are ML models with many layers, so stage 05 is the base. Knowing
 - [ ] **Attention and transformers**
 - [ ] **Fine-tuning** pretrained models
 
+## Projects I built at this stage
+- [vit-classification](https://github.com/chapi1420/vit-classification): Vision Transformer from scratch, 80.9% on CIFAR-10
+- [uncertainty_quantification1](https://github.com/chapi1420/uncertainty_quantification1): calibration of CNNs, ensembles, MC Dropout and Bayesian NNs
+
 ## Free resources
 - [Neural Networks: Zero to Hero (Andrej Karpathy)](https://karpathy.ai/zero-to-hero.html)
 - [Practical Deep Learning for Coders (fast.ai)](https://course.fast.ai/)

@@ -21,6 +21,10 @@ Algorithms train the problem-solving habit that every other stage needs. They al
 | Sorting algorithms, with tests and a complexity table | [sorting/](sorting/) |
 | Binary tree: traversals, height, balance | [trees/binary_tree.py](trees/binary_tree.py) |
 
+## Projects I built at this stage
+- [Cpp](https://github.com/chapi1420/Cpp): linked lists, stacks, queues, BSTs and sorting in C++
+- [5k_dsa_tutorial](https://github.com/chapi1420/5k_dsa_tutorial): short Python problems
+
 ## Free resources
 - [CS50x](https://cs50.harvard.edu/x/): Harvard's intro to computer science
 - [NeetCode roadmap](https://neetcode.io/roadmap): practice problems grouped by pattern

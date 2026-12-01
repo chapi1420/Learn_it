@@ -15,6 +15,12 @@ Classic ML teaches the workflow behind all of AI: prepare data, train, evaluate 
 - [ ] **Unsupervised learning:** k-means, PCA
 - [ ] **One end-to-end project:** data → model → evaluation → write-up
 
+## Projects I built at this stage
+- [Brent_oil](https://github.com/chapi1420/Brent_oil): time series, change points, ARIMA and LSTM
+- [Bati_Bank](https://github.com/chapi1420/Bati_Bank): credit scoring with RFM and Weight of Evidence
+- [auto-insurance](https://github.com/chapi1420/auto-insurance): scikit-learn pipelines, CatBoost, MLflow
+- [data_science](https://github.com/chapi1420/data_science): pandas notebooks
+
 ## Free resources
 - [Machine Learning Specialization (Andrew Ng)](https://www.coursera.org/specializations/machine-learning-introduction)
 - [scikit-learn user guide](https://scikit-learn.org/stable/user_guide.html)

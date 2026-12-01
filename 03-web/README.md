@@ -14,6 +14,11 @@ Web is the fastest way to see your code do something real, which keeps beginners
 - [ ] **A frontend framework** (React or Next.js)
 - [ ] **Shipping it:** Docker, deployment, CI with GitHub Actions
 
+## Projects I built at this stage
+- [mopin](https://github.com/chapi1420/mopin): full-stack Pinterest-style app: React, Express, SQLite
+- [damotas-interface](https://github.com/chapi1420/damotas-interface): booking flow in Next.js and Tailwind
+- [shelf-date-monitor](https://github.com/chapi1420/shelf-date-monitor): Flask and SQLite CRUD app
+
 ## Free resources
 - [MDN Learn web development](https://developer.mozilla.org/en-US/docs/Learn)
 - [The Odin Project](https://www.theodinproject.com/)

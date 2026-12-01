@@ -12,6 +12,10 @@ With deep learning behind you, an LLM is a familiar idea: a big transformer that
 - [ ] **RAG:** chunking, retrieval, hybrid search, re-ranking
 - [ ] **Evaluation:** how to measure whether answers are correct and grounded
 
+## Projects I built at this stage
+- [RAG_on_nutrition](https://github.com/chapi1420/RAG_on_nutrition): RAG from scratch over a textbook (in progress)
+- [RAG_course](https://github.com/chapi1420/RAG_course): LangChain, Chroma and IBM watsonx
+
 ## Free resources
 - [Hugging Face LLM Course](https://huggingface.co/learn/llm-course)
 - The API docs of whichever model provider you use
