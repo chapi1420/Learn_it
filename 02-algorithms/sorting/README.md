@@ -28,8 +28,8 @@ Sorting is the classic first topic in algorithms. Every algorithm below solves t
 ## Run and test
 
 ```bash
-python algorithms/sorting/merge_sort.py      # run one algorithm on an example list
-python algorithms/sorting/test_sorting.py    # check all of them against sorted()
+python 02-algorithms/sorting/merge_sort.py      # run one algorithm on an example list
+python 02-algorithms/sorting/test_sorting.py    # check all of them against sorted()
 ```
 
 ## Try it yourself

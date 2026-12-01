@@ -1,8 +1,8 @@
 """Check every sorting algorithm against Python's built-in sorted().
 
 Run from the repo root with either:
-    python -m pytest algorithms/sorting
-    python algorithms/sorting/test_sorting.py
+    python -m pytest 02-algorithms/sorting
+    python 02-algorithms/sorting/test_sorting.py
 """
 import random
 
