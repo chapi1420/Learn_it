@@ -17,6 +17,9 @@ A mobile app is usually a client for an API you've already built (stage 03), oft
 |---|---|
 | First Kotlin program | [kotlin/hello.kt](kotlin/hello.kt) |
 
+## Projects I built at this stage
+- [catallizo_wallet-v1](https://github.com/chapi1420/catallizo_wallet-v1): wallet app in Java Swing and SQLite
+
 ## Free resources
 - [Android Basics with Compose](https://developer.android.com/courses/android-basics-compose/course) (Kotlin)
 - [Flutter documentation](https://docs.flutter.dev/)
