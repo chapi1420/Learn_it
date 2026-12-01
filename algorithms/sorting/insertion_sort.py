@@ -1,16 +1,24 @@
-'''thi is one of the simplest sorting algorithms. you will have two indextes playing this role 
-and you idealy split the list into sorted and unsorted region. It has time complexity of O(n^2) nad space comlexity of O(1)'''
+"""Insertion sort
 
-A = [-9, 1, 9, 4, 6, -10, 9, 5, 6, 7, 3, 2, 1, 0]
-def insert_srt(lis: list)->list:
-    n = len(lis)
-    for i in range(1, n):
-        key = lis[i]
-        j = i-1
-        while j>=0 and lis[j]>key:
-            lis[j+1] = lis[j]
-            j -=1
-        lis[j+1] =key
-    return lis
-insert_srt(A)
-print(A) 
+Split the list into a sorted part (left) and an unsorted part (right).
+Take the next item from the unsorted part and slide it left until it sits in
+the right place, like sorting playing cards in your hand.
+
+Time:  O(n^2), or O(n) when the list is already sorted
+Space: O(1), sorts the list in place
+"""
+
+
+def insertion_sort(items: list) -> list:
+    for i in range(1, len(items)):
+        key = items[i]
+        j = i - 1
+        while j >= 0 and items[j] > key:
+            items[j + 1] = items[j]  # shift bigger items one step right
+            j -= 1
+        items[j + 1] = key
+    return items
+
+
+if __name__ == "__main__":
+    print(insertion_sort([-9, 1, 9, 4, 6, -10, 9, 5, 6, 7, 3, 2, 1, 0]))

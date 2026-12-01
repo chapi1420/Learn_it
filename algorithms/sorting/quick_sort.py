@@ -1,20 +1,26 @@
-'''this is another advanced algorithm that uses the concept of recurstion to sort elements in an array.
-it divides a list into the left side, right side and middle number to be useed as comparison.
-in this case, we will be taling the last element as the middle comparison base and the left side is the set of list less 
-than the middle index, whi(le the right side contains those greater than the base'''
+"""Quick sort
 
-A = [-9, 1, 9, 4, 6, -10, 9, 5, 6, 7, 3, 2, 1, 0]
+Divide and conquer: pick a pivot (here, the last item), put everything smaller
+or equal on its left and everything bigger on its right, then sort both sides
+with recursion.
 
-def quick_sort(lis: list)-> list:
-    if len(lis)<=1:
-        return lis
-    p = lis[-1]
-    L = [x for x in lis[:-1] if x <=p]
-    R = [x for x in lis[:-1] if x >p]
+Time:  O(n log n) on average, O(n^2) in the worst case (for example, an
+       already sorted list, because the last item is then always the biggest)
+Space: O(n), because this simple version builds new lists. The classic
+       in-place version (Lomuto or Hoare partition) needs only O(log n).
+"""
 
-    L =quick_sort(L)
-    R =quick_sort(R)
 
-    return L + [p] + R
-b =quick_sort(A)
-print(b)
+def quick_sort(items: list) -> list:
+    if len(items) <= 1:
+        return items
+
+    pivot = items[-1]
+    left = [x for x in items[:-1] if x <= pivot]
+    right = [x for x in items[:-1] if x > pivot]
+
+    return quick_sort(left) + [pivot] + quick_sort(right)
+
+
+if __name__ == "__main__":
+    print(quick_sort([-9, 1, 9, 4, 6, -10, 9, 5, 6, 7, 3, 2, 1, 0]))
