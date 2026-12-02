@@ -18,6 +18,7 @@ Classic ML teaches the workflow behind all of AI: prepare data, train, evaluate 
 ## Projects I built at this stage
 - [Survive_titanic](https://github.com/chapi1420/Survive_titanic): end-to-end project: features, model comparison, data leakage, API, tests
 - [Brent_oil](https://github.com/chapi1420/Brent_oil): time series, change points, ARIMA and LSTM
+- [Catallizo_predictions](https://github.com/chapi1420/Catallizo_predictions): stock signals, walk-forward testing and an honest backtest, with a dashboard
 - [Bati_Bank](https://github.com/chapi1420/Bati_Bank): credit scoring with RFM and Weight of Evidence
 - [auto-insurance](https://github.com/chapi1420/auto-insurance): scikit-learn pipelines, CatBoost, MLflow
 - [data_science](https://github.com/chapi1420/data_science): pandas notebooks
