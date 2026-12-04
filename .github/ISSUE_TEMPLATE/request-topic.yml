@@ -1,0 +1,30 @@
+name: Request a topic
+description: Something you'd like the roadmap to cover
+labels: ["topic"]
+body:
+  - type: input
+    id: topic
+    attributes:
+      label: Topic
+      placeholder: Vector databases
+    validations:
+      required: true
+  - type: dropdown
+    id: stage
+    attributes:
+      label: Roadmap stage
+      options:
+        - 01 Foundations
+        - 02 Algorithms
+        - 03 Web
+        - 04 Math
+        - 05 Machine Learning
+        - 06 Deep Learning
+        - 07 LLMs and RAG
+        - 08 Agents
+        - 09 Mobile
+        - Not sure
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it would help

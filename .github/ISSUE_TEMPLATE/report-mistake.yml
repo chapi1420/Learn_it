@@ -1,0 +1,23 @@
+name: Report a mistake
+description: Something in the notes or code is wrong, unclear or broken
+labels: ["fix"]
+body:
+  - type: input
+    id: where
+    attributes:
+      label: Where
+      description: File and section, or a link to the line
+      placeholder: 02-algorithms/sorting/README.md, "Key ideas"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's wrong
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Suggested fix
+      description: Optional
