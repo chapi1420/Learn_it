@@ -34,7 +34,7 @@ Keep the repo **public** so the work counts on your profile.
 
 - [x] **Day 1**: Connect the local folder to GitHub, add `.gitignore`, `LOG.md` and this plan. First PR: README skeleton. Merge it yourself.
 - [x] **Day 2**: Beginner roadmap diagram in the README, numbered stage folders with a README each, and a cleanup of the older notes.
-- [ ] **Day 3**: Issue template and PR template in `.github/`. Open and close a small issue (like a typo) within 5 minutes.
+- [x] **Day 3**: Issue template and PR template in `.github/`. Open and close a small issue (like a typo) within 5 minutes.
 - [ ] **Day 4**: Foundations notes: the terminal and Git commands I use every day → `01-foundations/git-and-terminal.md`
 - [ ] **Day 5**: Turn on GitHub Discussions and post "Ask me anything about learning AI". Add a GitHub Action that checks links in markdown files.
 
