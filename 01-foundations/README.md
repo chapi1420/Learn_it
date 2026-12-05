@@ -6,8 +6,8 @@
 Every later stage assumes you can run code, install packages and track changes. Skipping this makes everything after it feel harder than it is.
 
 ## What to learn
-- [ ] **Terminal:** moving between folders, running programs, environment variables
-- [ ] **Git and GitHub:** commit, branch, merge, pull request
+- [ ] **Terminal:** moving between folders, running programs, environment variables ([notes](git-and-terminal.md#the-terminal))
+- [ ] **Git and GitHub:** commit, branch, merge, pull request ([notes](git-and-terminal.md#git))
 - [ ] **Python basics:** variables, loops, functions, lists and dicts, files, errors
 - [ ] **Python tools:** virtual environments (`venv`), `pip`, reading error messages
 - [ ] **Intermediate Python:** classes, modules, type hints, [async programming](python/asyncio/)
@@ -15,6 +15,7 @@ Every later stage assumes you can run code, install packages and track changes. 
 ## In this folder
 | Topic | Notes |
 |---|---|
+| The terminal and Git commands I use every day | [git-and-terminal.md](git-and-terminal.md) |
 | Async programming in Python | [python/asyncio](python/asyncio/) |
 
 ## Projects I built at this stage
